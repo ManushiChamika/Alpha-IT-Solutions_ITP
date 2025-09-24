@@ -68,24 +68,6 @@
 
 ---
 
-## 🧠 UX Flow Diagram
-
-
-graph TD;
-  A[Home] --> B[View Products];
-  A --> C[Custom Pre-Builds];
-  C --> D[Customize Components];
-  D --> E[Add to Cart / Place Order];
-  A --> F[Book Repair Appointment];
-  A --> G[Submit Inquiry];
-  A --> H[Leave Review];
-  E --> I[Track Orders];
-  F --> I;
-  G --> J[Chatbot & FAQ];
-
-
----
-
 ## ⚙️ Tech Stack
 
 | 🔧 Section          | 💻 Technology Used                         |
